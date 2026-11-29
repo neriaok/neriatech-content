@@ -66,7 +66,7 @@ function fade(t,a,b,d=0.35){ // visible between a and b with fades
 const msgs=[['m1',2.6],['m2',4.2],['m3',5.8],['m4',7.0],['m5',8.4],['m6',9.4]];
 const typing=[[3.3,4.2],[6.2,7.0],[8.8,9.4]];
 window.setT=function(t){
-  const h=fade(t,0,2.3); $('hook').style.opacity=h; $('hook').style.transform=`scale(${1+0.04*t})`;
+  const h=ease((2.3-t)/0.35); $('hook').style.opacity=h; $('hook').style.transform=`scale(${1+0.04*t})`;
   const p=fade(t,2.2,11.0,0.4); $('phone').style.opacity=p; $('tag').style.opacity=p;
   $('phone').style.transform=`translateY(${(1-ease((t-2.2)/0.5))*120}px)`;
   for(const [id,at] of msgs){const e=$(id),k=ease((t-at)/0.3);e.style.opacity=k;e.style.transform=`translateY(${(1-k)*30}px)`;e.style.display=t<at-0.01?'none':'block';}

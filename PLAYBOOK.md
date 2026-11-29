@@ -59,6 +59,7 @@
 - `reel_template_whatsapp.html` + `render_reel.py <html> <frames_dir> <sec> 15` ואז ffmpeg (ראו למטה) – ריל מונפש. הפונקציה `setT(t)` מציירת כל פריים.
 - `build_week_preview.py <repo> tools/assets/logo.png <out.html> <dates...>` – קובץ תצוגה מקדימה בסגנון אינסטגרם לכל פוסטי השבוע.
 - **כל ריל חייב תמונת שער (`cover_ms`).** ברירת המחדל של אינסטגרם היא הפריים הראשון, וברילס המונפשים שלנו הוא כמעט ריק (רקע כהה לפני שהטקסט נכנס), כך שבגריד הפרופיל זה נראה כמו ריבוע שחור. בכל קובץ ריל לכתוב `"cover_ms": <מילישניות>` של פריים שבו הכותרת והתוכן כבר על המסך (בדוק בעיניים).
+- **הפריים הראשון של כל ריל חייב להראות כותרת (בשביל פייסבוק).** `cover_ms` משפיע רק על אינסטגרם. לפייסבוק הריל עולה דרך `/videos` בלי תמונת שער, ופייסבוק לוקח את הפריים הראשון. לכן בתבנית שכבת הפתיחה (hook) כבר גלויה ב-t=0 בלי fade-in. אם בונים ריל בלי התבנית: לא לפתוח במסך ריק. לבדוק בעיניים את הפריים הראשון של ה-MP4 הסופי (`ffmpeg -i reel.mp4 -frames:v 1 first.jpg`).
 - **כל ריל חייב שמע אמיתי.** אינסטגרם לא מאפשר להוסיף מוזיקה לריל שכבר פורסם, וספריית המוזיקה של אינסטגרם לא זמינה דרך ה-API. לרילס מונפשים: `python3 tools/make_music.py <שניות> music.wav [bpm]` (מוזיקה מקורית בלי זכויות יוצרים), ובקידוד להשתמש ב-`-i music.wav` במקום `anullsrc`. לבדוק עם volumedetect ש-mean_volume גבוה מ-‎-30dB.
 - קידוד ריל:
   `ffmpeg -framerate 15 -i frames/f%04d.jpg -f lavfi -i anullsrc=r=48000:cl=stereo -shortest -r 30 -c:v libx264 -profile:v high -pix_fmt yuv420p -b:v 4M -maxrate 4.5M -bufsize 9M -g 30 -c:a aac -b:a 128k -ar 48000 -movflags +faststart reel.mp4`
