@@ -1,0 +1,35 @@
+{
+  "type": "carousel",
+  "approved": false,
+  "files": [
+    {
+      "media_type": "IMAGE",
+      "image_url": "https://raw.githubusercontent.com/neriaok/neriatech-content/main/media/2026-12-17-automation-safety-net/01.jpg"
+    },
+    {
+      "media_type": "IMAGE",
+      "image_url": "https://raw.githubusercontent.com/neriaok/neriatech-content/main/media/2026-12-17-automation-safety-net/02.jpg"
+    },
+    {
+      "media_type": "IMAGE",
+      "image_url": "https://raw.githubusercontent.com/neriaok/neriatech-content/main/media/2026-12-17-automation-safety-net/03.jpg"
+    },
+    {
+      "media_type": "IMAGE",
+      "image_url": "https://raw.githubusercontent.com/neriaok/neriatech-content/main/media/2026-12-17-automation-safety-net/04.jpg"
+    },
+    {
+      "media_type": "IMAGE",
+      "image_url": "https://raw.githubusercontent.com/neriaok/neriatech-content/main/media/2026-12-17-automation-safety-net/05.jpg"
+    },
+    {
+      "media_type": "IMAGE",
+      "image_url": "https://raw.githubusercontent.com/neriaok/neriatech-content/main/media/2026-12-17-automation-safety-net/06.jpg"
+    },
+    {
+      "media_type": "IMAGE",
+      "image_url": "https://raw.githubusercontent.com/neriaok/neriatech-content/main/media/2026-12-17-automation-safety-net/07.jpg"
+    }
+  ],
+  "caption": "כל אוטומציה תיתקע מתישהו. שרת עמוס, סיסמה שהשתנתה, חיבור שנפל. השאלה היא לא אם, אלא מה בניתם מראש.\n\nאלה 5 דברים שאני מוסיף לכל אוטומציה: התראה כשמשהו נכשל, יומן שגיאות, ניסיון חוזר אוטומטי, דרך ידנית לגבות, ובדיקה על נתוני דמה לפני כל שינוי.\n\nמה הכי מפחיד אתכם באוטומציה? כתבו לי בתגובות. ואם יש לכם אוטומציה שנתקעת, שלחו לי הודעה 👇\n\n#אוטומציה #עסקים_קטנים #טכנולוגיה_לעסקים #neriatech"
+}
